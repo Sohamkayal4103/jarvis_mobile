@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+
+# Expo / Metro
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# Native build output
+.kotlin/
+android/.gradle/
+android/build/
+android/app/build/
+ios/build/
+ios/Pods/
+
+# Xcode user data
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcuserstate
+
+# Signing / secrets
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+google-services.json
+GoogleService-Info.plist
+android/local.properties
+ios/.xcode.env.local
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+
+# Local package archives / patches
+*.orig.*
+*.tgz
+
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+
+# Test coverage
+coverage/
+
+# Bundled ML model assets (large; provisioned/downloaded at runtime — see src/lib/speakerEmbedding.ts)
+assets/models/
+
+# macOS
+.DS_Store

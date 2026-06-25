@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "JARVIS Mobile",
+    "slug": "jarvis-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "deploymentTarget": "15.5",
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sohamkayal.jarvismobile.dev"
+    },
+    "android": {
+      "package": "com.jarvis.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-dev-client",
+      "expo-audio",
+      "expo-sqlite",
+      "expo-asset"
+    ]
+  }
+}
